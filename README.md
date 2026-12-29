@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kanisha-258/DSA-Java/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kanisha-258/DSA-Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Kanisha-258/DSA-Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanisha-258/DSA-Java/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Kanisha-258/DSA-Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Kanisha-258/DSA-Java/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Kanisha-258/DSA-Java/tree/master/0119-pascals-triangle-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Kanisha-258/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Kanisha-258/DSA-Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanisha-258/DSA-Java/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Matrix
 |  |
 | ------- |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kanisha-258/DSA-Java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanisha-258/DSA-Java/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -148,4 +151,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Kanisha-258/DSA-Java/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanisha-258/DSA-Java/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanisha-258/DSA-Java/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanisha-258/DSA-Java/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
