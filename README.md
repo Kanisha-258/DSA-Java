@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Kanisha-258/DSA-Java/tree/master/0278-first-bad-version) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Kanisha-258/DSA-Java/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Sorting
 |  |
@@ -171,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kanisha-258/DSA-Java/tree/master/2053-kth-distinct-string-in-an-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kanisha-258/DSA-Java/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
